@@ -1,0 +1,24 @@
+{
+  "name": "Next-Word-Predictor",
+  "archive": {
+    "fileName": "Next-Word-Predictor-main.zip",
+    "rootDirectory": "Next-Word-Predictor-main/",
+    "mimeType": "application/zip",
+    "compressedSizeBytes": 881332,
+    "uncompressedSizeBytes": 2692252,
+    "entryCount": 3
+  },
+  "files": [
+    {
+      "path": "Next-Word-Predictor-main/NextWordPredictor.ipynb",
+      "type": "notebook",
+      "sizeBytes": 2081331
+    },
+    {
+      "path": "Next-Word-Predictor-main/data.txt",
+      "type": "text_corpus",
+      "sizeBytes": 610921
+    }
+  ],
+  "description": "Next-word prediction project containing a Jupyter notebook implementation and a plain text dataset."
+}
